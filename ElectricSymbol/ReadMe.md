@@ -14,6 +14,9 @@ https://chansato.com/work/electrical-drawing-symbol-switch/
 新JIS回路図記号 (JSIA118)
 https://elecontsu.com/ctrl/gijutujouhou9/
 
+JSIA 118
+https://www.newcom07.jp/eparts/cadsym/jsia_118.html
+
 JIS C 0617 抜粋
 https://www.mitsubishielectric.co.jp/fa/ssl/learn/el/eln/course/fa_0131/cha_0/pdf/00000000_01.pdf
 
