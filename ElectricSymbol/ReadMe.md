@@ -6,7 +6,7 @@ https://pumpkinpai.web.fc2.com/Supple/Database/Documents_711.html
 https://ja.wikipedia.org/wiki/%E9%9B%BB%E6%B0%97%E7%94%A8%E5%9B%B3%E8%A8%98%E5%8F%B7
 
 
-JIS C 0617-2
+JIS C 0617-2 〜 0617-11 , JIS C 0303
 http://www.hidapio.jp/asahinet/gijutu/zukigou/zukigou.htm
 
 https://chansato.com/work/electrical-drawing-symbol-switch/
