@@ -13,6 +13,7 @@ https://chansato.com/work/electrical-drawing-symbol-switch/
 
 https://elecontsu.com/ctrl/gijutujouhou9/
 
+JIS C 0617 抜粋
 https://www.mitsubishielectric.co.jp/fa/ssl/learn/el/eln/course/fa_0131/cha_0/pdf/00000000_01.pdf
 
 
