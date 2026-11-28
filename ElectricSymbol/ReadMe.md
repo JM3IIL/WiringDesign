@@ -11,6 +11,7 @@ http://www.hidapio.jp/asahinet/gijutu/zukigou/zukigou.htm
 
 https://chansato.com/work/electrical-drawing-symbol-switch/
 
+新JIS回路図記号 (JSIA118)
 https://elecontsu.com/ctrl/gijutujouhou9/
 
 JIS C 0617 抜粋
