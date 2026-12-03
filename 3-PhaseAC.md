@@ -5,13 +5,13 @@ https://eleeleinfo.com/blog-3phase-ac2/
 https://ja.m.wikipedia.org/wiki/%E4%B8%89%E7%9B%B8%E4%BA%A4%E6%B5%81
 
 ## Y(星型/スター)結線
-- 相電圧 $V$
-- 線間電圧 $V_l$
+- 相電圧: $V$
+- 線間電圧: $V_l$
   
 $$V_l = \sqrt{3}V$$
 
-- 相電流 $I$
-- 線間電流 $I_l$
+- 相電流: $I$
+- 線間電流: $I_l$
 
 $$I_l = I$$
 
@@ -34,12 +34,12 @@ https://kakomonn.com/1denkikoujishi/questions/78600
 
 
 ## 電圧降下・電力損失
-- 電源電圧 $V_s$
-- 負荷電圧 $V_r$
-- 負荷電流 $I$
-- 電線抵抗 $r$
+- 電源電圧: $V_s[V]$
+- 負荷電圧: $V_r[V]$
+- 負荷電流: $I[A]$
+- 電線抵抗: $r[Ω]$
 
-電圧降下 ν(ニュー) [V]
+電圧降下: $ν(ニュー) [V]$
 $$ν = V_s - V_r = \sqrt{3}Ir$$
 
 電力損失
@@ -59,7 +59,7 @@ https://kakomonn.com/1denkikoujishi/questions/78601
 https://jeea.or.jp/course/contents/12151/
 
 変圧器のインピーダンス百分率
-%Z = (Z × S / Vn²) × 100
+$%Z = (Z × S / V_n^2) × 100$
 
 第一種電気工事士 令和6年度(2024)下期 問8
 https://kakomonn.com/1denkikoujishi/questions/78603
