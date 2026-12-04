@@ -20,3 +20,6 @@ https://blog.memo-labo.com/?p=215
 LA避雷器
 https://blog.memo-labo.com/?p=217
 
+過電流・短絡・地絡の基礎
+https://densetsu-tech.com/overcurrent-short-circuit-earth-fault-basics/
+
