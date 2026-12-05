@@ -24,11 +24,13 @@ https://en.m.wikipedia.org/wiki/Electrical_conduit
 
 
 ## 電気配管工事
-金属管工事　　metal　conduit　薄鋼電線管(C管)
-　　　　　　　　　　　　　　　　ねじなし電線管(E管)
-金属製可撓電線管工事 flexible metal conduit (FMC)
+|工事|英|資材|
+|:--|:--|:--|
+|金属管工事　|　metal　conduit　|薄鋼電線管(C管)|
+|　　　　　　　　　　|　　　　　　|ねじなし電線管(E管)|
+|金属製可撓電線管工事| flexible metal conduit |(FMC)|
 
-合成樹脂管工事　plastic　conduit
+|合成樹脂管工事|　plastic　conduit ||
 
 ケーブル工事
 
