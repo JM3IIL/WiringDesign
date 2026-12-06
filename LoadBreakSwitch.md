@@ -18,8 +18,8 @@ https://ja.wikipedia.org/wiki/%E9%AB%98%E5%9C%A7%E4%BA%A4%E6%B5%81%E8%B2%A0%E8%8
 高圧交流気中負荷開閉器 PAS(Pole Air Switch)
 
 ### 地絡継電装置付き高圧交流負荷開閉器
-UGS（地中線用負荷開閉器）
-GR付PAS（Ground Relay付Pole Air Switch）
+- UGS（地中線用負荷開閉器）
+- GR付PAS（Ground Relay付Pole Air Switch）
 
 
 ### 断路器　開閉器　遮断器
