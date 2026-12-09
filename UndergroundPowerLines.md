@@ -4,10 +4,10 @@
 - 管路
 - 暗渠
 
-https:/ljeea.or.jp/course/contents/04208/
+https://ljeea.or.jp/course/contents/04208/
 
 地中理設工事
-htps://eleking.net/k21/k21c/k21c-underground.html-
+https://eleking.net/k21/k21c/k21c-underground.html
 
 
 
