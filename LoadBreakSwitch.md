@@ -27,3 +27,4 @@ https://ja.wikipedia.org/wiki/%E9%AB%98%E5%9C%A7%E4%BA%A4%E6%B5%81%E8%B2%A0%E8%8
 -  開閉器（BS・LBSなど）：通常の使用電流（負荷電流）の入り切り。大きな事故電流は遮断できない。遮断器やヒューズと併用。
 -  断路器（DS）：消弧装置はない。電流を遮断する能力はない。点検や作業時の安全確保用、無電圧・無負荷で電路を切り離す。
 
+https://github.com/JM3IIL/WiringDesign/blob/main/BreakerSwitchDisconnect.md
