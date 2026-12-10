@@ -1,8 +1,8 @@
 # 力率
 
-- 有効電力 P [W]
-- 無効電力 Q [var]
-- 皮相電力 S [VA]
+- 有効電力 $P [W]$
+- 無効電力 $Q [var]$
+- 皮相電力 $S [VA]$
 
 力率
 $\cos\theta=\frac{P}{S}=\frac{P}{\sqrt{P^2+Q^2}}$
