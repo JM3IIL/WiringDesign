@@ -7,15 +7,15 @@
 力率
 $\cos\theta=\frac{P}{S}=\frac{P}{\sqrt{P^2+Q^2}}$
 
-- 全抵抗 R [Ω]
-- 全インピーダンス Z [Ω]
+- 全抵抗 $R [Ω]$
+- 全インピーダンス $Z [Ω]$
 
 力率
-- RLC直列回路の力率cosθ=R/Z
+- RLC直列回路の力率 $cosθ=R/Z$
 
 $\frac{R}{\sqrt{R^2 + (X_L - X_C)^2}}$
 
-- RLC並列回路の力率cosθ=Z/R
+- RLC並列回路の力率 $cosθ=Z/R$
 
 $\frac{1}{\sqrt{(\frac{1}{R})^2 + ((\frac{1}{X_L}) - (\frac{1}{X_C}))^2}} / R$
 
