@@ -38,10 +38,10 @@ https://www.japan-ems.jp/post-384/
 
 ## RLC直列回路
 
-- 抵抗 R [Ω]
-- インピーダンス Z [Ω]
-- 抵抗電圧 $V_r$ [V]
-- 電圧 V [V]
+- 抵抗 $R [Ω]$
+- インピーダンス $Z [Ω]$
+- 抵抗電圧 $V_r [V]$
+- 電圧 $V [V]$
 
 力率
 $\cos\theta=\frac{V_r}{V}=\frac{R}{Z}$
