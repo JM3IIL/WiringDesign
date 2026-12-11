@@ -16,7 +16,7 @@ $$V_l = \sqrt{3}V$$
 $$I_l = I$$
 
 電力 [W]
-$$P = \sqrt{3}V_lI_lcosθ = 3I^2R$$
+$$P = \sqrt{3}V_lI_l\cos\theta = 3I^2R$$
 
 
 ## Δ(デルタ/三角)結線
