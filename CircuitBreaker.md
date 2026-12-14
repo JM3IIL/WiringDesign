@@ -53,5 +53,7 @@ https://jeea.or.jp/course/contents/11104/
 |30A以下|60|60|2|
 |30A超え50A以下|60|60|4|
 
+### 遮断器
+https://sikakumaster.com/denko2shu_breaker-1812
 
 
