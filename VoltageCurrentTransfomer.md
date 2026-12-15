@@ -13,3 +13,7 @@ Wikipedia(JP) 変成器
 https://ja.wikipedia.org/wiki/%E5%A4%89%E6%88%90%E5%99%A8
 計器用変成器について
 https://www.jemic.go.jp/wp-content/themes/jemic/gizyutu/data1.pdf
+
+CT（変流器）・VT（計器用変成器）のワンポイントアドバイス｜富士電機テクニカ 
+https://share.google/RlDU05l3FMd0bRMJh
+
