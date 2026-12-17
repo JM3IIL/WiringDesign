@@ -4,4 +4,6 @@ https://denkikouji.fukulabo-e9.com/2020/02/200225-cablehead/
 
 ストレスコーン
 
-https://denkikouji.fukulabo-e9.com/2020/02/200225-cablehead/
+- ゴムストレスコーン形屋内終端接続部
+- ゴムとう管形屋外終端接続部
+- 耐塩害終端接続部
