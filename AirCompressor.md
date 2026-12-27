@@ -8,4 +8,6 @@
 ### for DIY
 - SK11 SR-035
 - ACP-13B
+- CP-8A
+- 
 
